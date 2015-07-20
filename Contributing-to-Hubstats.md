@@ -7,3 +7,7 @@ Sport Ngin would love to have contributions or improvements to Hubstats! If you'
 5. Wait for us to merge your PR!
 
 If you have any questions or concerns, feel free to bring up an issue in the Issues sidebar on the right, or you can make a new page on the Wiki and write to it there. Again, hopefully it won't take us too long to address.
+
+Lastly, we'd love to know if you're using Hubstats or working on Hubstats! We love open source here at Sport Ngin! So, feel free to make a page and write to the wiki about your Hubstats experience or what you'd like us to improve!
+
+Thanks in advance!
