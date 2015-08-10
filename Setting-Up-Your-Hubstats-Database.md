@@ -8,7 +8,7 @@ Then, you must install all of the migrations from Hubstats by using the command
 ```
 rake hubstats:install:migrations
 ```
-After that command is when you most likely need to update your `octokit.yml`, which there is more information about in the README.md. Remember, the `org_name` section of the `octokit.yml` is NECESSARY, while the `repo_list`, `team_list`, and `ignore_users_list` are optional. However, if the `team_list` is left empty and Hubstats isn't tracking any teams, there will be probably be some pages with useless functionality.
+After that command is when you most likely need to update your `octokit.yml`, which there is more information about in the README.md. Remember, the `org_name` section of the `octokit.yml` is NECESSARY, while the `repo_list`, `team_list`, and `ignore_users_list` are optional. However, if the `team_list` and/or 'repo_list' are left empty, there will be probably be some pages with useless functionality.
 
 After installing migrations, then run
 ```
@@ -22,7 +22,7 @@ once more for good measure. Finally, I can run
 ```
 rake hubstats:setup
 ```
-to get my databases populated. If any errors come up during this process at all, here are some commands that you can play around with until you try to get things working:
+to get my databases populated. If any errors come up during this process at all, here are some commands that you can play around with as you try to get things working correctly:
 ```
 * bundle exec rake db:drop
 * bundle exec rake db:setup
