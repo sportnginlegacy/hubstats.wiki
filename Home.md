@@ -1,3 +1,3 @@
 Welcome to the Hubstats Wiki!
 
-The README.md has a great start to how to set up Hubstats within an application, including configuration of the `octokit.yml` file, running commands to run run tests, running commands to copy migrations, and brief overviews discussing the whole GitHub webhook dealio. However, more details about setting up, using, and contributing to Hubstats will be posted here. WikiPages on the sidebar to the right will provide additional information.
+The README.md has a great start to how to set up Hubstats within an application, including configuration of the `octokit.yml` file, running commands to run tests, running commands to copy migrations, and brief overviews discussing the whole GitHub webhook dealio. However, more details about setting up, using, and contributing to Hubstats will be posted here. WikiPages on the sidebar to the right will provide additional information.
