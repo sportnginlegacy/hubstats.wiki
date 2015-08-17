@@ -1,3 +1,3 @@
-The `.soyuz.yml` file on the Hubstats main directory is pretty pointless, unless you use Sport Ngin's [soyuz](https://github.com/sportngin/soyuz), which is also open source. I highly recommend using it. It makes deployment tasks easy.
+The `.soyuz.yml` file on the Hubstats main directory is pretty pointless, unless you use Sport Ngin's [soyuz](https://github.com/sportngin/soyuz), which is open source. Sport Ngin highly recommends using it. It makes deployment tasks and commands easier.
 
-Along those lines, I also recommend using Sport Ngin's [octopolo](https://github.com/sportngin/octopolo). This makes simple tasks like making new branches, creating pull requests, and syncing to branches easy.
+Along those lines, we also recommend using Sport Ngin's [octopolo](https://github.com/sportngin/octopolo). This makes simple tasks like making new branches, creating pull requests, and syncing to branches easy. Both of these are, I believe, at least worth playing around with.
