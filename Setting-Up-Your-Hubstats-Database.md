@@ -39,6 +39,7 @@ If you're curious, here is a list of the tasks that we have made (defined in `li
 * rake hubstats:seed
 * rake hubstats:update_teams_in_pulls
 * rake hubstats:update_teams
+* rake hubstats:update_teams_from_file
 * rake hubstats:make_org_webhook
 ```
 A more detailed description of each of these tasks are written into the code in the file above.
